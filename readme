@@ -1,0 +1,63 @@
+# Transcritor de Áudio e Vídeo
+
+Este programa permite transcrever arquivos de áudio ou vídeos do YouTube para texto utilizando uma interface gráfica com CustomTkinter e o modelo Whisper.
+
+## Requisitos
+
+- Python 3.12 (recomendado)
+- FFmpeg instalado e disponível no PATH do sistema
+
+## Instalação
+
+### 1. Baixe o projeto
+
+Baixe ou clone este repositório e extraia os arquivos em uma pasta de sua preferência.
+
+### 2. Crie um ambiente virtual (venv)
+
+No terminal, navegue até a pasta do projeto e execute:
+
+python -m venv venv
+
+Ative o ambiente virtual:
+
+venv\Scripts\activate
+
+- **Windows:**
+
+### 3. Instale as dependências
+
+Com o ambiente virtual ativado, execute:
+
+pip install torch whisper customtkinter pydub yt-dlp
+
+
+> Se estiver usando Windows, baixe o FFmpeg em [https://ffmpeg.org/download.html](https://ffmpeg.org/download.html) e adicione o executável à variável de ambiente PATH.
+
+### 4. Execute o programa
+
+No terminal, execute:
+
+
+## Como usar
+
+- **Transcrever URL do YouTube**
+  1. Cole a URL do vídeo no campo "URL".
+  2. Clique em "Transcrever URL".
+  3. Aguarde o download e a transcrição. O arquivo de texto será salvo na pasta Downloads do usuário.
+
+- **Transcrever arquivo de áudio**
+  1. Clique em "Escolher arquivo" e selecione um arquivo de áudio suportado.
+  2. Clique em "Iniciar Transcrição".
+  3. Aguarde a transcrição. O arquivo de texto será salvo na pasta Downloads do usuário.
+
+## Observações
+
+- Os arquivos de áudio enviados são copiados para a pasta `uploads/` antes da transcrição.
+- O progresso da transcrição é exibido na barra de progresso.
+- O resultado final é salvo como um arquivo `.txt` na pasta Downloads do usuário.
+
+## Licença
+
+Este projeto é distribuído
+
